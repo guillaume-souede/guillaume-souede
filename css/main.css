@@ -1,8 +1,3 @@
-body {
-    margin: 60px auto;
-    width: 70%;
-    font-size: 100%;
-}
 nav ul, footer ul {
     font-family: 'Helvetica', 'Arial', 'Sans-Serif';
     padding: 0px;
@@ -47,7 +42,6 @@ nav {
 
 /* Téléphones : les tailles en vw deviennent illisibles, on repasse en tailles fixes */
 @media (max-width: 700px) {
-    body { width: auto; margin: 24px 16px; }
     nav { font-size: 15px; border-bottom-width: 1px; }
     footer { font-size: 13px; border-top-width: 1px; }
     h1 { font-size: 22px; }
