@@ -1,81 +1,42 @@
-<!doctype html>
-<html lang="fr">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Guillaume Souède</title>
-<meta name="description" content="Guillaume Souède : compétences, projets, parcours et contact.">
-<style>
-  body {
-    margin: 60px auto;
-    width: 70%;
-    max-width: 900px;
-    background: #fff;
-    color: #333;
-    font-family: Georgia, "Times New Roman", serif;
-    font-size: 18px;
-    line-height: 1.5;
-  }
-  nav, footer { font-family: Helvetica, Arial, sans-serif; font-weight: bold; }
-  nav { border-bottom: 1px solid #888; }
-  footer { border-top: 1px solid #888; margin-top: 48px; font-size: 15px; }
-  nav ul, footer ul { list-style: none; padding: 0; }
-  nav li, footer li { display: inline-block; margin-right: 20px; }
-  a { color: #069; text-decoration: none; }
-  a:hover { text-decoration: underline; }
-  h1 { font-family: Helvetica, Arial, sans-serif; font-size: 32px; margin: 32px 0 4px; color: #111; }
-  .role { margin: 0 0 0 1%; font-family: Helvetica, Arial, sans-serif; color: #469; }
-  h2 { font-size: 24px; color: #469; margin: 36px 0 8px 1%; }
-  p { margin: 8px 0 8px 3%; }
-  .banner { display: block; width: 100%; height: auto; margin-top: 16px; }
-  .photo { width: 160px; height: 160px; object-fit: cover; margin-top: 16px; }
-  @media (max-width: 600px) {
-    body { width: auto; margin: 32px 16px; font-size: 17px; }
-    nav li { margin-right: 14px; }
-  }
-</style>
-</head>
-<body>
-<nav>
-  <ul>
-    <li><a href="#">Accueil</a></li>
-    <li><a href="#projets">Projets</a></li>
-    <li><a href="#parcours">Parcours</a></li>
-    <li><a href="#cv">CV</a></li>
-  </ul>
-</nav>
+<!DOCTYPE html>
+	<html lang="fr">
+		<head>
+			<meta charset="utf-8">
+			<meta name="viewport" content="width=device-width, initial-scale=1.0">
+			<title>Guillaume Souède</title>
+			<!-- link to main stylesheet -->
+			<link rel="stylesheet" type="text/css" href="css/main.css">
+		</head>
+		<body>
+			<nav>
+	    		<ul>
+	        		<li><a href="">Accueil</a></li>
+				<li><a href="projets/">Projets</a></li>
+	        		<li><a href="parcours/">Parcours</a></li>
+	    		</ul>
+			</nav>
+			<div class="container">
 
-<img class="banner" src="image/banniere-adn.svg" alt="Double hélice d'ADN">
-<img class="photo" src="https://github.com/guillaume-souede.png?size=320" alt="Guillaume Souède">
-<h1>Guillaume Souède</h1>
-<p class="role">[Intitulé du poste]</p>
-
-<p>[Présentation en quelques lignes : ce que tu fais, tes domaines d'expertise, ce que tu cherches.]</p>
-<p>[Poste actuel] chez <a href="#">[Entreprise]</a>.</p>
-
-<h2>Compétences</h2>
-<p>- Langages : JavaScript, Python, Go, R, SQL.</p>
-<p>- Outils : GitHub Actions, Linux.</p>
-<p>- En cours d'apprentissage : Go, Machine Learning et intelligence artificielle.</p>
-
-<h2 id="projets">Projets</h2>
-<p>-[Nom du projet 1]. [Description courte, technologies utilisées.] <em><a href="#">[lien]</a></em></p>
-<p>-[Nom du projet 2]. [Description courte, technologies utilisées.] <em><a href="#">[lien]</a></em></p>
-<p>-[Nom du projet 3]. [Description courte, technologies utilisées.] <em><a href="#">[lien]</a></em></p>
-
-<h2 id="parcours">Parcours</h2>
-<p>-[2024 – aujourd'hui] : [Poste], <em>[Entreprise]</em>. [Missions principales.]</p>
-<p>-[2022 – 2024] : [Poste], <em>[Entreprise]</em>. [Missions principales.]</p>
-<p>-[Année] : [Diplôme], <em>[École]</em>.</p>
-
-<h2 id="cv">CV</h2>
-<p><a href="#">[Télécharger le CV (PDF)]</a></p>
-
-<footer>
-  <ul>
-    <li><a href="https://fr.linkedin.com/in/guillaume-sou%C3%A8de-9b79b1204">linkedin</a></li>
-    <li><a href="https://github.com/guillaume-souede">github</a></li>
-  </ul>
-</footer>
-</body>
-</html>
+<div class="grid-container">
+	<div class="grid-item">
+	<img alt="Croisements de pois de Mendel" src="image/mendel.svg" style="width:95%;margin-top:0.5vw">
+	</div>
+	<div class="grid-item">
+	<p>[Présentation en quelques lignes : ce que tu fais, tes domaines d'expertise, ce que tu cherches.]</p>
+	</div>
+	<div class="grid-item">
+	<p>Je travaille avec JavaScript, Python, Go, R et SQL, ainsi que GitHub Actions et Linux. J'apprends actuellement Go, le machine learning et l'intelligence artificielle.</p>
+	</div>
+	<div class="grid-item">
+	<p>Je suis actuellement [poste] chez <a href="#">[Entreprise]</a>.</p>
+	</div>
+</div>
+			</div><!-- /.container -->
+			<footer>
+	    		<ul>
+	        		<li><a href="https://fr.linkedin.com/in/guillaume-sou%C3%A8de-9b79b1204">linkedin</a></li>
+	        		<li><a href="https://github.com/guillaume-souede">github</a></li>
+				</ul>
+			</footer>
+		</body>
+	</html>
