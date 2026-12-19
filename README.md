@@ -16,3 +16,5 @@
 ---
 
 > “Bowtie!”
+
+<!-- Image du bandeau : Gustave Doré, « Satan chassé du ciel », Le Paradis perdu (1866), domaine public, via Wikimedia Commons. -->

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex">
+<title>Guillaume Souède – Page personnelle</title>
+<link rel="stylesheet" href="../css/main.css">
+</head>
+<body>
+<nav><ul>
+<li><a href="../">Accueil</a></li>
+<li><a href="../projets/">Projets</a></li>
+<li><a href="../parcours/">Parcours / CV</a></li>
+<li><a href="./" class="active">Page personnelle</a></li>
+</ul></nav>
+<main>
+<div id="content">
+<h1>Page personnelle</h1>
+<form class="lock" id="f">
+<p>Accès protégé par mot de passe.</p>
+<input type="password" id="pw" placeholder="Mot de passe" autocomplete="current-password" autofocus>
+<button type="submit">Entrer</button>
+<div class="err" id="err"></div>
+</form>
+</div>
+</main>
+<footer><ul>
+<li><a href="https://fr.linkedin.com/in/guillaume-sou%C3%A8de-9b79b1204">LinkedIn</a></li>
+<li><a href="https://github.com/guillaume-souede">GitHub</a></li>
+</ul></footer>
+<script>
+const P={"s":"Pqa4q4LDy6ZPaJvVZP6dtA==","i":"SCXHYCyq6xM17B9r","d":"9OKMW3ZEdbB0qVNJJIrdON+AAkED9DkTJQp4geghIQc29BqkoB+rcUbcYlG5siIjf4dpRZPaMINqLe27XWrudbTjjO/4ejNCwy0Utrx88yWqwkgpsKOdzqXwLwMLNjXa3HdClT3vulof4DwZvyFJQqzTAYlLPJdouAHufIcIxMmDbXKqxRM/ExKh0bfxBEfTQDUC1omPnOMaZkA="};
+const u=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
+async function open(pw){
+  const km=await crypto.subtle.importKey('raw',new TextEncoder().encode(pw),'PBKDF2',false,['deriveKey']);
+  const k=await crypto.subtle.deriveKey({name:'PBKDF2',salt:u(P.s),iterations:200000,hash:'SHA-256'},km,{name:'AES-GCM',length:256},false,['decrypt']);
+  const pt=await crypto.subtle.decrypt({name:'AES-GCM',iv:u(P.i)},k,u(P.d));
+  return new TextDecoder().decode(pt);
+}
+document.getElementById('f').addEventListener('submit',async e=>{
+  e.preventDefault();
+  try{ document.getElementById('content').innerHTML=await open(document.getElementById('pw').value); }
+  catch(_){ document.getElementById('err').textContent='Mot de passe incorrect.'; }
+});
+</script>
+</body>
+</html>
